@@ -1,0 +1,98 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f8b1d1, #fddde6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  padding-top: 40px;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  width: 400px;
+  text-align: center;
+}
+
+.title {
+  color: #ff4d8c;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px #ffb6c1;
+}
+
+.input-area {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+#newTask {
+  padding: 10px;
+  width: 70%;
+  border: 2px solid #ff91b3;
+  border-radius: 10px 0 0 10px;
+  outline: none;
+}
+
+#addBtn {
+  background: #ff4d8c;
+  color: white;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffeaf2;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.task-item.done span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.task-item:hover {
+  background: #ffd6e8;
+  transform: scale(1.03);
+}
+
+/* Toast animation */
+.toast {
+  visibility: hidden;
+  min-width: 250px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 12px;
+  padding: 14px;
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  transition: opacity 0.5s, bottom 0.5s;
+  opacity: 0;
+}
+
+.toast.show {
+  visibility: visible;
+  opacity: 1;
+  bottom: 60px;
+}
+
+.toast.success { background: #4BB543; }
+.toast.error { background: #E63946; }
+.toast.delete { background: #ff4d8c; }
+.toast.info { background: #0096c7; }
